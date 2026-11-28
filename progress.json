@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-11-28T15:11:31.843Z",
+  "items": {
+    "problem:1252": {
+      "kind": "problem",
+      "id": "1252",
+      "title": "Fused Row-wise Softmax CUDA Kernel",
+      "difficulty": "medium",
+      "category": "Cuda",
+      "url": "https://www.deep-ml.com/problems/1252",
+      "path": "problems/1252-fused-row-wise-softmax-cuda-kernel",
+      "first_solved_at": "2026-11-28T15:11:27.434Z",
+      "last_pushed_at": "2026-11-28T15:11:27.434Z",
+      "language": "python",
+      "lines": 110
+    }
+  }
+}
